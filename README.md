@@ -17,3 +17,7 @@ empress_express/
 ├── models.py          # Domain classes: User, Customer, Driver, Admin, Booking
 ├── storage.py         # Flat-file loading, saving, and default data setup
 └── README.md          # Project overview and usage guide
+
+## Acknowledgements & Reference Material
+- Developed for **CIS020-1: Introduction to Software Development** (lecturer: Gerard Ragbir).
+- Project structure and README layout were informed by course examples in the `Uba` repository (`uba-basic`), while the application logic and flat-file persistence for Empress Express were written for this assignment.

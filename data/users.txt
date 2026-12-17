@@ -1,0 +1,4 @@
+admin|admin123|System Administrator|admin
+marcus|pass123|Marcus Reid|driver|DP-1042
+elena|pass123|Elena Vance|driver|DP-2089
+ZIVA|ZIVA123|ZIVA JOYETTE|customer|12 ROYAL PALM AVE ARIMA|8685550192|ZIVA@GMAIL.COM

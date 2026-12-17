@@ -1,6 +1,6 @@
 # Empress Express — Taxi Booking System (Console Version)
 
-A command-line Python taxi booking application developed for **CIS020-1 — Introduction to Software Development**. It demonstrates object-oriented design, pipe-delimited flat-file persistence, role-based console menus, and automated schedule conflict prevention.
+A command-line Python taxi booking application developed for *Introduction to Software Development*. To demonstrates object-oriented design, pipe-delimited flat-file persistence, role-based console menus, and automated schedule conflict prevention.
 
 ## Features
 - **Customer:** Register an account, log in, book a taxi trip (pickup, drop-off, date, and time), view personal booking history, and cancel active bookings.
